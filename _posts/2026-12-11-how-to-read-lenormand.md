@@ -5,7 +5,7 @@ date: 2026-12-11 07:00:01 -0700
 tag: article
 topic: divination
 short-description: "How to do a Lenormand reading: ask, shuffle and read the cards in order, then try 3-card, 5-card and 3x3 spreads and the 36-card Grand Tableau with its houses."
-categories: lenormand reading, how to do a lenormand reading, lenormand grand tableau, lenormand 3x3, how to read lenormand cards, how to read lenormand, lenormand spreads, lenormand 3 card spread, lenormand 5 card spread, lenormand 9 card spread, lenormand houses, lenormand yes or no, lenormand questions, lenormand for beginners, petit lenormand, lenormand history, game of hope, cartomancy, divination
+categories: lenormand, cartomancy, divination, witchblr, lenormand cards, lenormand reading, oracle cards, tarotblr, fortune telling, card reading, witch community, witchcraft, beginner witch, divination community, petit lenormand, lenormand deck
 img: "lenormand-cards-game-of-hope.jpg"
 img-text: "Antique Lenormand cards from the Game of Hope: Letter, Heart, Coffin, Fox and Rider. Photo by Matthias on Wikimedia Commons"
 permalink: how-to-read-lenormand
