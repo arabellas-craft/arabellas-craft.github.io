@@ -27,11 +27,13 @@ The game's instructions already suggested fortune-telling: lay the cards out in 
 
 The deck is named after Marie-Anne Le Normand, a famous Paris fortune-teller who died in 1843. She read with tarot and ordinary playing cards, and nothing shows she ever used the Game of Hope.[^1][^3] After her death, publishers sold copies of Hechtel's deck under her name as the Petit Lenormand ("little Lenormand").[^3] Many came with an instruction sheet from the late 1840s signed by "Philippe Lenormand," a made-up heir. That sheet is where the original card meanings come from.[^5] Every Lenormand book published before 2000 used it.[^1]
 
+If you'd like to read with antique cards, my [printable Geüens-Seaux Lenormand deck](https://ko-fi.com/s/64f7b5e659?utm_source=website){:target="_blank" rel="noopener noreferrer"} reproduces an antique Belgian Lenormand deck.
+
 Lenormand reads differently from tarot, with fixed meanings and no reversed cards. If you're still choosing a system, [compare Lenormand with tarot, oracle cards and playing cards](https://juniperdivination.com/difference-between-tarot-oracle-lenormand-playing-cards) first.
 
 ## How to Do a Lenormand Reading
 
-Every Lenormand reading starts the same way, whatever the spread.
+Every Lenormand reading starts the same way, whatever the spread. All you need is a 36-card Lenormand deck. If you don't have one yet, you can [print the antique Geüens-Seaux deck at home](https://ko-fi.com/s/64f7b5e659?utm_source=website){:target="_blank" rel="noopener noreferrer"}.
 
 1. **Choose your question.** The more specific it is, the more literal and useful the answer. "Will I hear back about the job this week?" works better than "What about my career?" If you don't have a question, ask "What's important for me to know today?"
 2. **Pick the card that stands for you.** This card is called the significator. Most readers use the Lady for a woman and the Gentleman for a man. You can also choose a topic card for the question, such as the Ring for a contract or the Ship for a move. The significator is most useful in larger readings like the Grand Tableau, or with the key-card method below.
@@ -64,6 +66,8 @@ Five cards give a fuller answer than three. With five, start by reading the midd
 **Using the key-card method.** Say you ask, "How will things go at my new job?" You use the Gentleman as your significator and pull him out with two cards on each side. Before him are the Heart and the Clouds. After him are the Tower and the Bouquet. The cards before show what led up to now: you took this job with mixed feelings (Heart) and some confusion (Clouds). The cards after show where it's heading: a formal process like a review or HR paperwork (Tower) that ends with a reward or some appreciation (Bouquet).
 
 The same approach works for a line of seven or nine. Odd numbers always leave a middle card to anchor the reading.
+
+{% include article-kofi-callout.html %}
 
 ## 9-Card Lenormand Spread (3x3)
 
