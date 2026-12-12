@@ -11,7 +11,7 @@ img-text: "Antique Lenormand cards from the Game of Hope: Letter, Heart, Coffin,
 permalink: how-to-read-lenormand
 ---
 
-Lenormand gives you clear answers fast. Its 36 cards show everyday things like a Dog, a Tree, a Lady and a Child, and each one has a simple meaning. The Dog is a friend. The Tree is health. Because the meanings are fixed and literal, the deck is easy to learn and good at everyday questions, like how a new job will go or whether the news you're waiting for is on its way.
+Lenormand gives you clear answers fast. Its 36 cards show everyday things like a Dog, a Tree, a Lady and a Child, and [each one has a simple meaning](/lenormand-card-meanings). The Dog is a friend. The Tree is health. Because the meanings are fixed and literal, the deck is easy to learn and good at everyday questions, like how a new job will go or whether the news you're waiting for is on its way.
 
 You read the cards together in groups of two or more, a lot like reading a sentence. Three cards give a quick answer you can pull before work, and they can answer a yes or no question too.
 
@@ -153,7 +153,7 @@ You don't need to read all 36 houses. Start with your significator. See which ho
 
 ## Tips for Learning Lenormand
 
-Start small. Pull three cards a day for a week and read them as one sentence. Once pairs start to make sense without checking the meanings, move up to five cards, then the 3x3.
+Start small. Pull three cards a day for a week and read them as one sentence. Once pairs start to make sense without checking the [card meanings](/lenormand-card-meanings), move up to five cards, then the 3x3.
 
 Save the Grand Tableau for when you want the big picture. It takes longer, but by then you'll already know how to read cards together, so it's the same skill on a bigger table.
 
