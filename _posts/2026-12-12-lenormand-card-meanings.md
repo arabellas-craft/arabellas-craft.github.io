@@ -1,13 +1,13 @@
 ---
 layout: article
 title: "Lenormand Card Meanings & Combinations: All 36 Cards"
-date: 2026-12-14 07:00:01 -0700
+date: 2026-12-12 07:00:01 -0700
 tag: article
 topic: divination
 short-description: "Lenormand meanings for all 36 cards, with what each card says about a person, timing and yes or no, plus how Lenormand combinations work."
 categories: lenormand, lenormand cards, lenormand card meanings, lenormand combinations, petit lenormand, lenormand deck, lenormand reading, cartomancy, divination, witchblr, tarotblr, oracle cards, fortune telling, card reading, witch community, witchcraft, beginner witch, divination community
-img: "lenormand-cards-game-of-hope.jpg"
-img-text: "Antique Lenormand cards from the Game of Hope: Letter, Heart, Coffin, Fox and Rider. Photo by Matthias on Wikimedia Commons"
+img: "lenormand-card-meanings-game-of-hope.jpg"
+img-text: "Lenormand cards 1 to 18 from Johann Kaspar Hechtel's Game of Hope, about 1799. Public domain, via Wikimedia Commons"
 permalink: lenormand-card-meanings
 ---
 
