@@ -17,6 +17,8 @@ Below is an A–Z dictionary of the symbols that show up most often, grouped by 
 
 Two things shape every meaning below: where the symbol sits in the cup, and what it already means to you. Both are covered further down, after the symbols themselves.
 
+This dictionary covers the symbols. For the whole process, from picking and brewing the tea to reading the cup, see my beginner's guide, [Brewing Insights](https://ko-fi.com/s/16c793f6af?utm_source=website&utm_medium=product%20link){:target="_blank" rel="noopener noreferrer"}.
+
 ## Animal Symbols
 
 Animals are the symbols most readers spot first, because a few specks of tea are enough to suggest a wing, a tail, or a pair of ears.

@@ -14,6 +14,8 @@ About 1,900 years ago, a Roman soldier and politician named Hadrian was anxious 
 
 You don't need a deck or anything else you'd have to buy. If you own books, you can start tonight. It's one of the methods in my [beginner's guide to divination methods](/beginner-divination-methods-guide), and it's the easiest one to try.
 
+If you want to go further than this article, my [bibliomancy eBook](https://ko-fi.com/s/71bb6a9240?utm_source=website&utm_medium=product%20link){:target="_blank" rel="noopener noreferrer"} adds three-passage spreads and two sample readings worked from start to finish.
+
 ## What Is Bibliomancy?
 
 The word *bibliomancy* joins the Greek word for book with *-mancy*, the ending used for kinds of divination, as in cartomancy. Someone who practices it is a bibliomancer.
