@@ -4,7 +4,7 @@ title: "Ogham Divination: How to Read the Irish Alphabet for Guidance"
 date: 2026-02-08 07:00:01 -0700
 tag: article
 topic: irish
-short-description: Learn how to read ogham divination with this complete guide. Includes 20 feda, medieval bríatharogam, traditional meanings, and DIY reading methods.
+short-description: How to read ogham divination with sticks or stones you already own, using the medieval bríatharogam instead of Graves' tree calendar. Free reference guide on Ko-fi.
 categories: ogham, ogham divination, irish divination, celtic divination, divination, witchcraft, paganism, irish paganism, celtic paganism, witch tips, divination methods, divination tools, beginner witch, baby witch, witch resources, pagan resources, tarot alternative, oracle divination, runes, witchblr, paganblr, divination practice, folk magic, irish mythology, celtic mythology, ogham alphabet, tree magic, forest witch, green witch, divination guide
 img: irish-ogham-stone.jpg
 permalink: how-to-read-ogham-divination
@@ -14,7 +14,7 @@ Ogham is an ancient Irish alphabet from the 4th-5th century CE. It has 20 letter
 
 You can practice ogham divination with items you already own. Wooden sticks, painted stones, even slips of paper work fine. No expensive tools required. The accessibility of the system makes it practical for beginners while offering depth for experienced practitioners.
 
-This guide gives will cover how to do divination with ogham. If you want more historical background on ogham as a writing system and its archaeological evidence, start with [this introduction to ogham](/ogham-an-introduction) first.
+This guide covers how to do divination with ogham. If you want more historical background on ogham as a writing system and its archaeological evidence, start with [this introduction to ogham](/ogham-an-introduction) first.
 
 ## The Robert Graves Problem
 
