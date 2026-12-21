@@ -9,31 +9,39 @@ img: "irish-new-years-traditions.jpg"
 permalink: irish-new-year-folk-magic-la-coille
 ---
 
-New Year's wasn't a big deal in Ireland historically. Christmas mattered more. The agricultural year started on February 1st, not January 1st. And until the calendar reform of 1751, the legal year officially began on March 25th anyway.
+New Year's wasn't a big deal in Ireland historically. Christmas mattered more. Folklorist Kevin Danaher notes in *The Year in Ireland* that country people counted their working year from February 1st, and until the calendar reform of 1751, the legal year began on March 25th.[^1]
 
-But people still marked the turn of the year with specific customs—mostly about managing luck, blessing the household, and forecasting what the coming months might bring. These practices, documented in the 1930s Dúchas.ie Schools' Collection and Kevin Danaher's *The Year in Ireland*, reveal what mattered to rural communities: careful attention at threshold moments, communal celebration, and making do with what you had.
+People still marked the turn of the year, mostly with customs for managing luck and forecasting the months ahead.
 
-## New Year's Eve: Bells, Cakes, and Wind Direction
+## What Lá Coille Means
 
-Urban areas went bigger with the celebrations. In Drogheda, the Brass and Reed Band played at midnight, boats blew horns, church bells rang ([Dúchas](https://www.duchas.ie/en/cbes/5008889/4963983/5079237){:target="_blank" rel="noopener noreferrer"}). In Longford, people waited up to hear bells from multiple parishes "ring out the old and ring in the new," then bands paraded from church to church while young people followed in procession ([Dúchas](https://www.duchas.ie/en/cbes/5009169/4993858/5103065){:target="_blank" rel="noopener noreferrer"}).
+The Irish name for New Year's Day is *Lá Coille*. It's sometimes spelled *Lá Caille* ([listen to the pronunciation](https://www.teanglann.ie/en/fuaim/L%c3%a1_Caille){:target="_blank" rel="noopener noreferrer"}).
 
-The music shifted at midnight. One Longford account describes "lonely music" played during the final minutes of the old year, then "glad music" to welcome the new one ([Dúchas](https://www.duchas.ie/en/cbes/5009169/4993858/5103065){:target="_blank" rel="noopener noreferrer"}). Old people gathered at "joins" to drink each other's health. Young people danced traditional sets—Siege of Ennis, Walls of Limerick, Bridge of Athlone—until almost morning.
+## Irish New Year's Eve Traditions: Bells, Open Doors and Dancing
 
-Rural areas were quieter. A Clare resident noted that in the country, "there is not much show at all about the day. It is just like an ordinary Holiday quite different from the great fuss and joy always about Christmas" ([Dúchas](https://www.duchas.ie/en/cbes/5177626/5173935/5199793){:target="_blank" rel="noopener noreferrer"}).
+Towns went bigger with the celebrations. In Drogheda, the Brass and Reed Band played the old year out, bells rang at midnight, and boats blew their horns.[^2] In the rural parish of Killoe, County Longford, people waited up to hear the bells of four churches "ring out the old and ring in the new," and local bands paraded from one church to the next with young people following.[^3]
 
-### Weather Watching and Wind Direction
+The same Longford account describes "lonely music" in the last few minutes of the old year, then "glad music" to welcome the new one. Old people gathered at "joins" to drink each other's health. Young people danced the Siege of Ennis, the Walls of Limerick and the Bridge of Athlone until almost morning.[^3]
 
-New Year's Eve was prime time for divination. Weather signs got read and interpreted, especially wind direction. In County Kerry, which way the wind blew indicated political fortunes — a west wind meant the Irish cause would flourish, an east wind meant English interests would prevail.
+Many households opened their doors at midnight. In Rampark, County Louth, the bells rang the old year out and the new year in, "and every door is left open to let the luck of the New Year in."[^4] In Mucklagh, County Offaly, people opened the back door "to let out the old year" and the front door "to let in the new year."[^5]
 
-A Waterford account describes people staying seated through the evening, watching the wind. "They would remain seated until that night and be overjoyed when the wind blew from the west. However, they were sad when the wind blew from the east" ([Dúchas](https://www.duchas.ie/en/cbes/4428112/4379359/4462756){:target="_blank" rel="noopener noreferrer"}).
+Other places were quieter. A Clare account: "Here in the country, there is not much show at all about the day. It is just like an ordinary Holiday quite different from the great fuss and joy always about Christmas".[^6]
 
-For personal divination, girls tucked holly and ivy leaves or mistletoe sprigs under their pillows to dream of future husbands. A Longford family had each member draw two slips of paper with saints' names written on them—these became your patron guardians for the coming year. You kept the slips in your prayer book ([Dúchas](https://www.duchas.ie/en/cbes/5009138/4990405/5101158){:target="_blank" rel="noopener noreferrer"}).
+## New Year's Eve Divination: Wind Direction and Dreams
 
-### The Cake-Throwing Ritual
+New Year's Eve was a night for forecasting the year, and wind direction got the most attention. Danaher records that in west Kerry, the wind showed which way politics would go: a west wind meant the Irish cause would flourish, and an east wind meant the English interest would win.[^1]
 
-New Year's Eve was called *Oíche na Coda Móire* "night of the big portion" and eating a large supper supposedly ensured plenty for the coming year. But the real ritual involved baking a large cake or loaf, then throwing or pounding it against the door to banish hunger from the household.
+In An Rinn, County Waterford, a west wind meant the year would go well and an east wind meant victory for your enemies. People stayed up into the night watching for it and were overjoyed when it blew from the west.[^7]
 
-Regional variations existed, but the structure stayed consistent. In Kilkenny, the wife or mother of the family would close and bolt all doors and windows, then take the "Christmas Loaf" and pound it against the door three times while saying in Irish:
+For personal divination, Danaher says girls put holly and ivy leaves or a sprig of mistletoe under their pillows to dream of their future husbands.[^1] In Forgney, County Longford, the family wrote saints' names on slips of paper and each person drew two. Those saints were your special guardians for the coming year, and you kept the slips in your prayer book.[^8]
+
+## Banging Bread on the Door to Banish Hunger
+
+New Year's Eve was called *Oíche na Coda Móire* (the night of the big portion), because eating a very large supper was supposed to bring plenty in the coming year.[^1] A related custom was to throw or pound a cake against the door to drive hunger out of the house.
+
+Danaher collects several versions.[^1] In Kildare, the man of the house baked a large barmbrack, took three bites of it, and dashed it against the main door in the name of the Trinity, sending starvation "to the King of the Turks." The family gathered up the pieces and ate them.
+
+In Kilkenny, Nicholas O'Kearney described a family doing something similar in the mid-1800s, though on the eve of the Twelfth Day (January 5th) rather than New Year's Eve.[^1] The housewife bolted the doors and windows, then pounded a large loaf called the Christmas Loaf against the door while repeating three times in Irish:
 
 <div class="two-column-list">
     <blockquote>
@@ -54,11 +62,7 @@ Regional variations existed, but the structure stayed consistent. In Kilkenny, t
     </blockquote>
 </div>
 
-The household then gathered up the fragments and ate them.
-
-Why the Turks? No clear answer. It appears in multiple accounts across different counties, suggesting it was a widespread phrase, but the specific reasoning is lost. Some farmers repeated the ceremony at the byre door to ensure fodder for the cows.
-
-In West Limerick, the cake was rapped on the door with slightly different words:
+In west Limerick, the cake was rapped on the door with these words:
 > Happiness in and misfortune out
 >
 > from this night until a year from tonight.
@@ -67,72 +71,69 @@ In West Limerick, the cake was rapped on the door with slightly different words:
 >
 > Amen.
 
-As is often the case with practices found of Duchas, Christian prayers have been grafted onto seemingly older hunger-banishment customs and are able to coexist.
+Many farmers repeated the ceremony at the byre door so the cows would have plenty of fodder.[^1]
 
 {% include article-kofi-callout.html %}
 
-### First Footing Prep
+## First Footing in Ireland and the New Year Blessing
 
-People believed the first person or creature to enter the house after midnight determined your luck for the year. Ideal first footer: dark-haired man. Black cats also counted as lucky.
+Danaher describes a popular belief that the first person or creature to enter the house after midnight decided your luck for the year. The lucky first footer was a dark-haired man. A black cat counted too.[^1]
 
-Many households hedged their bets. They'd send out a suitably dark-haired male friend or family member before midnight to perform the "lucky first footing" right after the bells rang. Others left it to chance—and were happy when the first visitor turned out to be a dark-haired boy, who'd get sweets or money for his trouble.
+Many households sent a suitably dark-haired friend or family member out before midnight to come back in as the lucky first footer. Others left it to chance and were happy when the first visitor turned out to be a dark-haired boy, who'd get sweets or money for his trouble.
 
-## New Year's Day: Lá Coille and the Management of Luck
+In Kilfenora, County Clare, a man was invited to call early on New Year's morning, and no one else was let in until he arrived. When he came, he blessed the household for the coming year. No woman was to bless anyone that morning until he had blessed them first.[^9]
 
-The Irish name for New Year's Day is *Lá Coille* ([listen to the pronunciation](https://www.teanglann.ie/en/fuaim/L%c3%a1_Caille){:target="_blank" rel="noopener noreferrer"}).
+In An Rinn, the first person up that morning walked around the house three times. The first two times, they stopped at the door and said "*Beannacht Dé isteach annsa*" (God's blessing in here), and on the third round they came in saying it. Everyone else who was up answered them. The custom was meant to keep God's blessing on the household all year, and by 1938 it had long since died out.[^7]
 
-### The First Footer's Blessing
+## Irish New Year's Day Superstitions: What Not to Do
 
-If you'd arranged for a specific first footer, he had a job to do. In one detailed Clare account, a man would be invited to arrive early on New Year's morning. No one else could enter the house until he arrived. When he showed up, he blessed the household for the coming year. "No woman should bless anyone that morning until that man has blessed that person" ([Dúchas](https://www.duchas.ie/en/cbes/4922376/4875511/5079005){:target="_blank" rel="noopener noreferrer"}).
+New Year's Day came with a long list of prohibitions, all based on the idea that whatever you did that day, you'd be doing all year.
 
-In Waterford, the ritual was slightly different. The first person to sit down that morning would walk around the house three times. The first two times, they'd stop at the door and say "God's blessing come in" ("*Beannacht Dé isteach annsa*" in Irish), and on the third circuit, they'd enter while saying it. Everyone seated inside would respond. The whole thing was done "so that God's blessing would be upon them during the new year" ([Dúchas](https://www.duchas.ie/en/cbes/4428112/4379359/4462756){:target="_blank" rel="noopener noreferrer"}).
+**No spending money.** Several Clare accounts say this. "No money used be paid on New Year's Day".[^10] Shopkeepers wouldn't give anything out on credit.[^9] If you spent money on New Year's Day, you'd be spending it all year.[^6]
 
-By the time these customs were documented in the 1930s, that particular practice had "long since died out" ([Dúchas](https://www.duchas.ie/en/cbes/4428112/4379359/4462756){:target="_blank" rel="noopener noreferrer"}).
+**No throwing out ashes or sweeping.** If you did, you lost your luck.[^9] In Meath, the same went for throwing out water on New Year's Eve.[^11]
 
-### What You Should Not Do
+**No polishing shoes.** They had to be done the night before.[^10]
 
-New Year's Day came with an extensive list of prohibitions, all based on the logic that whatever you did that day, you'd be doing all year.
+**No digging graves.** A Clare account: "earth should not be reddened. No grave should be dug on that day, but it could be closed".[^12]
 
-**No spending money.** Multiple Clare accounts specify this. "No money used be paid on New Year's Day" ([Dúchas](https://www.duchas.ie/en/cbes/5177638/5175057/5192077){:target="_blank" rel="noopener noreferrer"}). Shopkeepers wouldn't give anything out on credit ([Dúchas](https://www.duchas.ie/en/cbes/4922376/4875511/5079005){:target="_blank" rel="noopener noreferrer"}). If you spent money on New Year's Day, you'd be spending it all year ([Dúchas](https://www.duchas.ie/en/cbes/5177626/5173935/5199793){:target="_blank" rel="noopener noreferrer"}).
+**No crying, especially for children.** "Children are warned not to cry on New Year's Day as they would be crying for the whole year".[^6]
 
-**No throwing out ashes or sweeping.** "If you do, you are losing your luck" ([Dúchas](https://www.duchas.ie/en/cbes/4922376/4875511/5079005){:target="_blank" rel="noopener noreferrer"}). Same went for throwing out water—"you throw your luck away" ([Dúchas](https://www.duchas.ie/en/cbes/5008974/4972517/5111655){:target="_blank" rel="noopener noreferrer"}).
+**No red-haired women visiting.** "If a red haired woman came on New Year's Day you would not have a bit of luck for the year".[^13] The Kilfenora account says a woman, especially a red-haired woman, coming into the house early that morning would make the house unlucky for the year, and only an enemy would do it.[^9]
 
-**No polishing shoes.** They had to be done the night before ([Dúchas](https://www.duchas.ie/en/cbes/5177638/5175057/5192077){:target="_blank" rel="noopener noreferrer"}).
+## Irish New Year's Day Traditions: Food, Gifts and Greetings
 
-**No digging graves.** One Waterford account specifies: "earth should not be reddened. No grave should be dug on that day, but it could be closed" ([Dúchas](https://www.duchas.ie/en/cbes/5177649/5176763/5202242){:target="_blank" rel="noopener noreferrer"}).
+**Wish people a happy New Year.** The greeting was "I wish you a happy New Year".[^6]
 
-**No crying, especially for children.** "Children are warned not to cry on New Year's Day as they would be crying for the whole year" ([Dúchas](https://www.duchas.ie/en/cbes/5177626/5173935/5199793){:target="_blank" rel="noopener noreferrer"}).
+**Eat a festive meal.** In one Meath district, New Year's Day was "spent much the same as Christmas." Families made a pudding with currants, raisins, spices and porter, then roasted a turkey or goose.[^14]
 
-**No red-haired women visiting.** This one shows up repeatedly and specifically. "If a red haired woman came on New Year's Day you would not have a bit of luck for the year" ([Dúchas](https://www.duchas.ie/en/cbes/5177638/5175075/5192101){:target="_blank" rel="noopener noreferrer"}). Another account: "If a woman, especially a Red woman, enters a house early on the morning of [New Year's Day], your house will be unlucky for the rest of the year. It is your enemy who would do that" ([Dúchas](https://www.duchas.ie/en/cbes/4922376/4875511/5079005){:target="_blank" rel="noopener noreferrer"}).
+**Give gifts.** In Clare, people gave presents of seed potatoes to friends.[^10]
 
-The gendered nature of these taboos is hard to miss. Men blessed households. Women—particularly red-haired women—brought bad luck just by crossing the threshold.
+**Pray at graveyards.** Danaher records that if you passed a graveyard on New Year's Eve or Day, you said a prayer for everyone who had died during the year.[^1]
 
-### What Should Not Do
+## After New Year: Handsel Monday and the Mummers
 
-Greet people with "I wish you a happy New Year" ([Dúchas](https://www.duchas.ie/en/cbes/5177626/5173935/5199793){:target="_blank" rel="noopener noreferrer"}).
+Danaher describes Handsel Monday, the first Monday of the year, when children visited neighbors and relatives for a small gift of money. Refusing them was very unlucky. Some housewives baked small sweet cakes to give instead of coins.[^1]
 
-Eat a festive meal, though less elaborate than Christmas. Some families made pudding with currants, raisins, spices, and porter, then roasted a turkey or goose ([Dúchas](https://www.duchas.ie/en/cbes/5008982/4973699/5112822){:target="_blank" rel="noopener noreferrer"}).
+In Clare, though, giving out money on Handsel Monday meant "you would be giving it out the whole year round".[^13]
 
-Give gifts. In Clare, people gave presents of seed potatoes to friends ([Dúchas](https://www.duchas.ie/en/cbes/5177638/5175057/5192077){:target="_blank" rel="noopener noreferrer"}).
+Groups of men called mummers also went house to house on New Year's Day, singing and dancing and gathering money. A Longford account: "It is only the big men that disguise themselves, who are called 'Mummers'".[^15] In Galway, boys went out to gather money and were also called mummers.[^16]
 
-If you passed a graveyard on New Year's Eve or Day, say a prayer for everyone who died during the year.
+---
 
-### Traditions Extending into the New Year
-
-On Handsel Monday—the first Monday of the year—children went visiting for small money gifts. It was considered unlucky to refuse them. Some households gave small sweet cakes instead of coins.
-
-This conflicted with another belief from Clare: giving out money on Handsel Monday meant "you would be giving it out the whole year round" ([Dúchas](https://www.duchas.ie/en/cbes/5177638/5175075/5192101){:target="_blank" rel="noopener noreferrer"}). The customs didn't always align perfectly, even within the same communities.
-
-Groups of men called "mummers" also went house to house on New Year's Day, singing and dancing and gathering money. A Longford account specifies "it is only the big men that disguise themselves, who are called 'Mummers'" ([Dúchas](https://www.duchas.ie/en/cbes/5009143/4991020/5099983){:target="_blank" rel="noopener noreferrer"}). In Galway, boys went out to gather money and were also called mummers ([Dúchas](https://www.duchas.ie/en/cbes/4566073/4564574/4574296){:target="_blank" rel="noopener noreferrer"}).
-
-## Looking at New Year's Customs from a Modern Lens
-
-The threshold got treated with real care. The moment between old year and new year required attention, who crossed it first, what you said, what you did or didn't do. Luck wasn't fixed. You could lose it through careless action (throwing out ashes, spending money) or gain it through proper ritual (the right first footer, the blessing walk around the house, the cake pounded on the door).
-
-The hunger-banishment ritual combines sympathetic magic (physically throwing the cake at the door) with Christian prayer (invoking the Trinity). It's not purely one tradition or the other. It's both at once, which is how a lot of Irish folk practices actually worked.
-
-The gender dynamics are uncomfortable from a modern perspective. Women, especially red-haired women, coded as unlucky or even dangerous at this particular threshold. Men held the power to bless. These weren't neutral superstitions. They reflected and reinforced existing social hierarchies.
-
-But the communal aspect matters too. People stayed up together, danced together, rang bells together. They walked around houses three times saying blessings. They gave children money or cakes. They remembered their dead at the graveyard. The customs weren't just about individual luck—they bound communities together at the year's turning point.
-
-The specific customs might not translate directly, you probably don't need to banish famine to Turkey or worry about red-haired women. But the underlying principles still work: pay attention at transitions, gather community, speak blessings, consider what you're carrying forward and what you're leaving behind.
+[^1]: *[The Year in Ireland](https://bookshop.org/a/84772/9781856350938){:target="_blank" rel="noopener noreferrer"}* by Kevin Danaher
+[^2]: Dúchas Schools' Collection: [New Year Customs, Naomh Muire, Droichead Átha, Co. Louth](https://www.duchas.ie/en/cbes/5008889/4963983/5079237){:target="_blank" rel="noopener noreferrer"}
+[^3]: Dúchas Schools' Collection: [New Year Customs, Soran, Co. Longford](https://www.duchas.ie/en/cbes/5009169/4993858/5103065){:target="_blank" rel="noopener noreferrer"}
+[^4]: Dúchas Schools' Collection: [Christmas and New Years Customs, Páirc na Rian (C.), Rampark, Jenkinstown, Co. Louth](https://www.duchas.ie/en/cbes/5008818/4958826/5073155){:target="_blank" rel="noopener noreferrer"}
+[^5]: Dúchas Schools' Collection: [Festival Customs, Muclach, Co. Offaly](https://www.duchas.ie/en/cbes/5044593/5024313/5138985){:target="_blank" rel="noopener noreferrer"}
+[^6]: Dúchas Schools' Collection: [New Year Customs, Lúbán Díge (Bodyke), Co. Clare](https://www.duchas.ie/en/cbes/5177626/5173935/5199793){:target="_blank" rel="noopener noreferrer"}
+[^7]: Dúchas Schools' Collection: [Lá Caille, Baile Mhic Airt, An Rinn, Co. Waterford](https://www.duchas.ie/en/cbes/4428112/4379359/4462756){:target="_blank" rel="noopener noreferrer"} (in Irish)
+[^8]: Dúchas Schools' Collection: [New Year's Eve, Forgney, Ballymahon, Co. Longford](https://www.duchas.ie/en/cbes/5009138/4990405/5101158){:target="_blank" rel="noopener noreferrer"}
+[^9]: Dúchas Schools' Collection: [Lá Caille, Kilfenora (B.), Co. Clare](https://www.duchas.ie/en/cbes/4922376/4875511/5079005){:target="_blank" rel="noopener noreferrer"} (in Irish)
+[^10]: Dúchas Schools' Collection: [New Year's Day Customs, Cnoc an Éin, Cuinche, Co. Clare](https://www.duchas.ie/en/cbes/5177638/5175057/5192077){:target="_blank" rel="noopener noreferrer"}
+[^11]: Dúchas Schools' Collection: [Feast Days - New Year's Eve, Kilskeer (B.), Co. Meath](https://www.duchas.ie/en/cbes/5008974/4972517/5111655){:target="_blank" rel="noopener noreferrer"}
+[^12]: Dúchas Schools' Collection: [Lá Coille, Meelick (B.), Co. Clare](https://www.duchas.ie/en/cbes/5177649/5176763/5202242){:target="_blank" rel="noopener noreferrer"}
+[^13]: Dúchas Schools' Collection: [New Year's Day, Cnoc an Éin, Cuinche, Co. Clare](https://www.duchas.ie/en/cbes/5177638/5175075/5192101){:target="_blank" rel="noopener noreferrer"}
+[^14]: Dúchas Schools' Collection: [New Year's Day, Maio, Co. Meath](https://www.duchas.ie/en/cbes/5008982/4973699/5112822){:target="_blank" rel="noopener noreferrer"}
+[^15]: Dúchas Schools' Collection: [New Year's Day, Mercy Convent, Baile Mathúna, Co. Longford](https://www.duchas.ie/en/cbes/5009143/4991020/5099983){:target="_blank" rel="noopener noreferrer"}
+[^16]: Dúchas Schools' Collection: [New Year's Day, Cill a' Lachtáin, Co. Galway](https://www.duchas.ie/en/cbes/4566073/4564574/4574296){:target="_blank" rel="noopener noreferrer"}
