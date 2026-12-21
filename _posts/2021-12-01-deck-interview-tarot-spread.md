@@ -1,21 +1,43 @@
 ---
 layout: free-tarot-spread
-title: Deck Interview Tarot Spread
+title: "Deck Interview Tarot Spread: 3 Cards for a New Tarot Deck"
 date: 2021-12-01 10:51:01 -0700
 category: Simple
 tag: tarot-spread
-categories:  New Tarot Deck Interview, Tarot Deck Exploration Spread, Interviewing a New Tarot Deck, Tarot Cards Unveiled, Welcoming a New Tarot Deck, Tarot Deck Connection Reading, Initiate with a New Tarot Deck, Online Tarot Deck Interview, Bonding with Your Tarot Cards, New Beginnings with Tarot
-short-description: Discover the unique energy and insights of your new tarot deck with the New Tarot Deck Interview Tarot Spread. Unveil the deck's teachings about yourself and understand its best use to unlock the full potential of your new tarot journey.
+short-description: "A free 3-card deck interview tarot spread for getting to know a new deck. Explains each card position and includes an example reading."
 img: new-tarot-deck-interview-tarot-spread.jpg
-img-text: Unlock the Magic of Your New Tarot Deck with the New Tarot Deck Interview Tarot Spread
+img-text: "New Tarot Deck Interview Spread layout with three card positions: 1. What card best describes the energy of this deck? 2. What can this deck teach me or show me about myself? 3. What is the best use of this deck?"
 permalink: free-tarot-spreads/new-tarot-deck-interview-tarot-spread
 ---
-Embark on a transformative journey of exploration and self-discovery with the New Tarot Deck Interview Tarot Spread, designed to introduce you to the unique energy and insights of your new tarot deck. This spread serves as a profound initiation into the world of your deck, unveiling its essence and purpose.
+A deck interview is a reading about the deck itself. This one uses three cards, so it's a good first reading with a new deck. It also works on an old deck you haven't used in a while.
 
-Card 1: Unveil the dominant energy that characterizes your new tarot deck as the first card reveals the key essence that defines the deck's overall vibe and energy. Gain deeper insights into the overarching theme and energy that will shape your connection with the deck.
+## The Card Positions
 
-Card 2: Delve into the profound teachings and revelations that your new tarot deck holds about yourself. Discover the deck's capacity to mirror and illuminate aspects of your inner self, providing you with transformative insights and a deeper understanding of your own journey.
+**Card 1: What card best describes the energy of this deck?**  
+This card shows the deck's overall mood. A Knight of Wands suggests a fast, restless deck, and a Four of Swords suggests a quiet one.
 
-Card 3: Uncover the optimal way to harness and utilize the power of your new tarot deck. Explore the deck's best use and understand how it can serve as a valuable tool for self-reflection, guidance, and personal growth, allowing you to maximize the full potential of your new tarot journey.
+**Card 2: What can this deck teach me or show me about myself?**  
+This card names something about you that may keep coming up when you read with this deck.
 
-Engage in the enchanting experience of the New Tarot Deck Interview Tarot Spread and unveil the magic and wisdom that your new tarot deck holds. Let this spread serve as a guiding light, illuminating your path to self-discovery and empowerment through the captivating art of tarot reading.
+**Card 3: What is the best use of this deck?**  
+This card shows what kind of question suits the deck. Start with the suit. Pentacles point to work and money, and Cups point to feelings and relationships.
+
+## Example Reading
+
+**Card 1 is the Knight of Pentacles.** He sits on a horse that's standing still. This is a slow, steady deck.
+
+**Card 2 is the Eight of Swords.** A blindfolded woman stands in a ring of swords, but the ring has gaps. The deck may keep pointing at places where you feel stuck and have more room than you think.
+
+**Card 3 is the Two of Cups.** Two people face each other and trade cups. Bring this deck questions about you and one other person.
+
+Read together, the cards suggest a patient deck for relationship questions, especially when you think you're out of options.
+
+## After the Reading
+
+Write down the three cards and what you made of them. Check your notes after a few weeks of using the deck and see if they still fit.
+
+## More Deck Interview Spreads
+
+This is the shortest spread in my [Deck Interview Tarot Spreads PDF](https://ko-fi.com/s/6294b549e5?utm_source=website&utm_medium=product%20link){:target="_blank" rel="noopener noreferrer"}. The other four use 4, 5, 7 and 9 cards, and each has its own example reading. It's pay what you want.
+
+For the reasons to do this at all, read [why new tarot readers should interview their decks](/interview-your-tarot-deck).
