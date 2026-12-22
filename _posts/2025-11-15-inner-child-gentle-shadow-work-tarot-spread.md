@@ -60,6 +60,8 @@ Shadow work journaling is where the real work happens. Spend at least 10 minutes
 
 Set this reading aside and revisit it in a week. Notice what's shifted or what keeps showing up.
 
+{% include spread-products.html %}
+
 ## Making It a Practice
 
 Tarot shadow work becomes most effective through consistency, not intensity. Rather than one marathon session, try:

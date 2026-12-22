@@ -55,6 +55,8 @@ Then go through each position individually. One or two sentences of interpretati
 
 **After your reading:** Write down the cards and your initial impressions. Even a quick note on your phone works. Card 4 is worth keeping visible somewhere you'll see it during the month. Tape it to your mirror, set it as a phone reminder, stick a note on your coffee maker.
 
+{% include spread-products.html %}
+
 ## Reading This Spread Over Multiple Months
 
 This spread gets more powerful with repetition.

@@ -62,3 +62,5 @@ Ideally, before. Doing this spread *before* applying helps you narrow down what 
 
 ### Can beginners interpret career spreads?
 Yes! The "Finding Your Path" layout is designed to be intuitive. If you pull a card and aren't sure of the traditional meaning, look at the imagery. Does the figure look tired? Inspired? Victorious? Trust your gut reaction first.
+
+{% include spread-products.html %}

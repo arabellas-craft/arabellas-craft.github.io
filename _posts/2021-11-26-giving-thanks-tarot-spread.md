@@ -22,3 +22,5 @@ Card 3: Navigate through life's challenges and discover how to transform obstacl
 Card 4: Learn how to foster a continuous cycle of gratitude and abundance in your life. Unveil powerful strategies and approaches to perpetuate the spirit of thankfulness, creating a harmonious and enriching environment of gratitude.
 
 Embrace the transformative power of this Thanksgiving holiday and unlock a deeper understanding of gratitude and abundance in your life. Explore the Giving Thanks Tarot Spread to nurture a sense of appreciation and cultivate a life of abundance and joy.
+
+{% include spread-products.html %}

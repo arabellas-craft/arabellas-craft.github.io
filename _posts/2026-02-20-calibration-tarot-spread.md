@@ -63,6 +63,8 @@ Look at the relationship between the cards before you look at them individually.
 
 Card 3 closes the reading with forward momentum. Don't overthink it. What's one concrete thing you could try this week based on that card's energy?
 
+{% include spread-products.html %}
+
 ## Tips for Beginners
 
 Don't worry about getting the interpretation "right." Your gut reaction to a card is a valid interpretation.

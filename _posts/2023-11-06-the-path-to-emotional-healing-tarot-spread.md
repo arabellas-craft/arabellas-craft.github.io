@@ -22,3 +22,5 @@ The final two cards will give you the path to healing. Unearth the guiding light
 Embark on a journey of self-empowerment and inner resilience, fostering a profound understanding of your emotions and paving the way for a renewed sense of emotional well-being. Uncover the shadows, embrace the light, and embark on the path to holistic emotional healing.
 
 Unlock the transformative potential of shadow work, as you delve deep into the recesses of your subconscious, fostering profound emotional insight and nurturing an empowered sense of self-awareness.
+
+{% include spread-products.html %}

@@ -67,3 +67,5 @@ Pull these three cards in the morning. Takes less time than scrolling social med
 Or pull weekly and track patterns. If Mind consistently shows Swords, your thought patterns are your main problem. If Body keeps showing the same card, you're ignoring it. If Spirit shows isolation repeatedly, you know what needs addressing.
 
 The spread works because it's not trying to be profound. Three cards, three questions, actionable information.
+
+{% include spread-products.html %}

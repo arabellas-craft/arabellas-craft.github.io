@@ -23,3 +23,5 @@ Card 4: Illuminate the hidden truths and aspects that need to be brought into th
 Card 5: Receive the profound message that your spirit needs to hear during this season of illumination and growth. Allow the insights from the fifth card to guide you on your journey, offering you the wisdom and guidance necessary for your continued evolution and transformation.
 
 Embrace the transformative energy of the Summer Solstice Tarot Spread and immerse yourself in the radiant power of the season as you unlock the blessings, growth, and wisdom that await you on this journey of self-discovery.
+
+{% include spread-products.html %}

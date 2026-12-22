@@ -28,3 +28,5 @@ While the Garden of Insights spread can be applied to various situations and inq
 * Exploring various influences and perspectives surrounding a decision.
 * Unveiling hidden aspects or root causes that may be impacting your current circumstances.
 * Shedding light on potential outcomes and guiding you towards making informed choices.
+
+{% include spread-products.html %}

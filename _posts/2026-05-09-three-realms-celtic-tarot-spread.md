@@ -74,6 +74,8 @@ Once you've read each card, look at the suits and Major Arcana count across the 
 
 If a card feels out of place (a watery card in the Land position, an earthy card in the Sky position), read that as the spread telling you something. Cups grounding the Land position can mean your emotional life has become the most stable part of your situation. Pentacles in the Sky position can name material conditions that have grown into a larger frame than they used to be.
 
+{% include spread-products.html %}
+
 ## Tips for Beginners
 
 Read what the card actually shows, not what you wish it would say. The Three Realms spread tells you the shape of the situation. It doesn't tell you the resolution.

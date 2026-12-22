@@ -41,6 +41,8 @@ Look here for:
 Top Card (6): "Theme for the Season"
 This card ties everything together and gives you a focus until spring fully arrives.
 
+{% include spread-products.html %}
+
 ## Making the Most of Your Reading
 Unlike quick daily draws, this spread works best when you take time with it. Try:
 * Writing down your insights

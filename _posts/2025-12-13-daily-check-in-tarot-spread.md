@@ -42,6 +42,8 @@ This is your support card. What energy, perspective, or action would serve you w
 **Card 3: What to be mindful of**  
 Not a warning, just awareness. What deserves your attention today? What might you otherwise overlook? This card points to undercurrents, potential pitfalls, or opportunities you don't want to miss.
 
+{% include spread-products.html %}
+
 ## Reading the Cards
 
 Don't overthink it.

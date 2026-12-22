@@ -24,6 +24,8 @@ The full moon is a powerful time for reflection, release, and setting intentions
 
 **Revealing and Interpreting** Turn each card over one at a time, starting with the top card.  Take your time to observe the images and symbols on each card. How do they resonate with you? Trust your intuition and let the meanings unfold. You can consult a tarot guidebook for additional interpretations, but remember that the most meaningful insights often come from within. You many need to draw additional cards for clarity.
 
+{% include spread-products.html %}
+
 ## Tips for Beginners
 * Use a Rider-Waite-Smith deck or a similar deck: These decks have clear symbolism that is easy to understand, making them ideal for beginners.
 * Keep a journal: Record your interpretations and any insights that come to you during your reading. These [full moon journal prompts](/full-moon-ritual-ideas-and-journal-prompts/) give you a starting point, and journaling helps you track your progress and reflect on your growth.

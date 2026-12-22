@@ -107,6 +107,8 @@ All Pentacles: Self-love is practical. It's about how you care for your body, ma
 
 If the Four of Cups in the action position makes you feel resistant rather than reflective, that resistance is valuable data. Why does the suggestion to pause feel threatening?
 
+{% include spread-products.html %}
+
 ## Tips for Better Readings
 
 **Ask clear questions if you need them**

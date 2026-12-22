@@ -20,3 +20,5 @@ Card 3: Foster a deeper understanding of the situation with the guidance of the 
 Card 4: Discover the necessary steps to move forward as the fourth card offers practical guidance and actionable advice. Allow the Question Tarot to illuminate the path ahead, providing you with the clarity and direction needed to take meaningful and purposeful actions toward resolution and progress.
 
 Unlock the transformative power of the Question Tarot's "What Do I Need to Know?" Tarot Spread and harness its insights to gain clarity, understanding, and a profound sense of empowerment as you navigate your current situation with confidence and purpose.
+
+{% include spread-products.html %}

@@ -68,6 +68,8 @@ Look at the suits across all four positions. Three or more Pentacles tells you t
 
 Two or more Majors signals a situation with more weight than ordinary maintenance can address. Pay attention to which positions they land in. A Major in the Continental Misunderstanding position often points to a frame inherited from a much larger source than your personal history: a religion, a cultural narrative, a professional norm you absorbed before you could question it.
 
+{% include spread-products.html %}
+
 ## Tips for Beginners
 
 You don't need a traditional witchcraft background to use this spread. The position questions stand on their own as a [working-week check-in](/free-tarot-spreads/weekly-tarot-spread-aligned-week). Read Card 1 as "what part of my environment can I actually use," Card 2 as "what's the real task," Card 3 as "what frame am I bringing that might not fit," and Card 4 as "what doesn't have to be done alone."

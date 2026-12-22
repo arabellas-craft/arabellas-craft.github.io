@@ -55,6 +55,8 @@ Read Cards 2 and 3 together, top to bottom: the message for now, then the messag
 
 Read Card 4 last, against Cards 2 and 3. Advice from your family reads differently once you know what kind of winter you're heading into.
 
+{% include spread-products.html %}
+
 ## Where the Veil Idea Comes From
 
 The idea that the barrier between worlds thins at Samhain turns up in print in 1940. In the Irish folk record, the dead come home on All Souls' Night as the Holy Souls, let out of Purgatory for the night. [Five claims about Samhain](/halloween-origins-samhain-claims) traces both.

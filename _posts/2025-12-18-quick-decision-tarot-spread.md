@@ -65,6 +65,8 @@ Then look at the specific meanings. If you're new to tarot, here's what to look 
 
 **Reversed cards** (if you read reversals) often indicate blocked energy, delays, or internal rather than external experiences of that card's meaning.
 
+{% include spread-products.html %}
+
 ## The Blind Spot Card
 
 This is where it gets interesting.

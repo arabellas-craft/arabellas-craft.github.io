@@ -29,3 +29,5 @@ This versatile spread can be used for various purposes, including:
 * Connecting with nature: Reflect on your relationship with the natural world and the elements of earth, sea, and sky.
 
 The Triple Spiral Spread is a powerful tool for anyone seeking a deeper understanding of themselves and their connection to the world around them. Its simplicity and symbolism make it an accessible and insightful spread for both beginners and experienced tarot readers.
+
+{% include spread-products.html %}

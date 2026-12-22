@@ -19,3 +19,5 @@ Card 2: Gain insight into the reasons behind your resistance to change or your a
 Card 3: Discover empowering techniques for integrating and healing the identified aspects of your shadow self. The Shadow Work Tarot provides invaluable insights and actionable steps for fostering self-acceptance, inner harmony, and emotional healing, enabling you to navigate the integration of your shadow with grace and compassion.
 
 Engage with the profound healing power of the Shadow Work Tarot and embrace the transformative journey of self-discovery and growth. Illuminate the depths of your shadow self, and embark on a path of integration and healing, fostering a sense of wholeness and inner peace.
+
+{% include spread-products.html %}

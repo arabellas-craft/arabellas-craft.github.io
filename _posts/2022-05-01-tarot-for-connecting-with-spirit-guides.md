@@ -74,6 +74,8 @@ Then read Cards 3 and 4 together. What's being held for you, and what's being as
 
 Read all four as a sequence last. Who is here, what they're saying, what they're already doing, what they want from you. If it doesn't cohere on the first pass, leave the cards out where you can see them and come back in a few hours. Spirit guide spreads often unfold in time rather than in the moment.
 
+{% include spread-products.html %}
+
 ## Tips for Beginners
 
 Take notes during the reading, not after. The first read is the truest one; what you remember tomorrow will already be filtered.

@@ -81,6 +81,8 @@ Look at the suits across all four positions. Three or more cards from one suit t
 
 The Major Arcana count matters here too. Two or more Majors signals a turning point with more weight than ordinary maintenance can address.
 
+{% include spread-products.html %}
+
 ## Tips for Beginners
 
 You don't need to know the mythology in detail to use this spread. The position questions stand on their own. If you want the deeper context though, [the Mythological Cycle overview](/irish-mythology-mythological-cycle) covers the gods and stories the treasures come from, and [the Celtic Reconstructionism cosmology article](/celtic-reconstructionism-theology-cosmology) covers the broader framework these objects sit inside.

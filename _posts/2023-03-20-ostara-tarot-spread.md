@@ -19,3 +19,5 @@ The Earth (Cards 2 & 3): Explore the intricate alignment of your life with the n
 The Bloom (Card 4): Embrace the insights provided by the fourth card, which illuminates the beautiful manifestations that will emerge from the seeds of new beginnings. Gain a deeper understanding of the potential outcomes and the blossoming possibilities that await you as you nurture and cultivate the energies initiated by this powerful Ostara Tarot Spread.
 
 Engage with the profound energies of the Ostara Tarot Spread and unlock the transformative potential of new beginnings and growth. Embrace the spirit of renewal and new life as you step into a season of potential and manifestation, fostering a journey of profound growth and transformation.
+
+{% include spread-products.html %}

@@ -78,3 +78,5 @@ If you're looking at these cards thinking "I already know this," good. Sometimes
 Use this tarot spread when you can't identify your feelings. Track it over time. Notice patterns. Do the work of actually addressing what comes up.
 
 That's how this becomes useful instead of just another tarot spread you pull once and forget.
+
+{% include spread-products.html %}

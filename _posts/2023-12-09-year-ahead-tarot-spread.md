@@ -22,3 +22,5 @@ The spread includes seven cards, each with a specific focus:
 5. The Legacy: This card reveals the lasting impact of your experiences this year. It represents the wisdom gained, the relationships forged, and the mark you will leave on the world around you.
 6. The Shadow: This card reveals hidden aspects of the Guiding Light, potential pitfalls or areas where you might be misled or neglectful.
 7. The Guiding Star: Throughout this year, let this theme be your compass. It represents the guiding force that will help you navigate challenges, embrace opportunities, and ultimately achieve your goals.
+
+{% include spread-products.html %}

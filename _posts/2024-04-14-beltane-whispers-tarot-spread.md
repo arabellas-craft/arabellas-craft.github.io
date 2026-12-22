@@ -50,3 +50,5 @@ If the spread surfaces something worth following, here are practical starting po
 **Write one page about one person.** Pick someone from your family history and write down what you know: what's documented, what's family lore, what's a gap. The gaps are usually as interesting as the facts.
 
 **Handle the objects.** If you have anything physical from your family — a photo, a tool, a letter — spend time with it. Objects hold information that documents don't.
+
+{% include spread-products.html %}

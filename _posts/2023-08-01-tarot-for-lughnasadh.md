@@ -21,3 +21,5 @@ Card 3: Unearth the aspects that need to be removed or released from your life a
 Card 4: Gain profound insights into the upcoming winter as the fourth card, representing the wheel, unveils what you need to know about the season ahead. Allow the Lughnasadh Tarot Reading to guide you through the preparations and insights required to navigate the transformative energies of the approaching winter with grace and resilience.
 
 Step into the sacred celebration of Lughnasadh with the Lughnasadh Tarot Reading, and immerse yourself in the spirit of abundance, gratitude, and preparation for the transformative energies that lie ahead during the upcoming winter season.
+
+{% include spread-products.html %}

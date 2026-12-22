@@ -71,6 +71,8 @@ The "What Really Matters" card is your North Star. Once you know what values or 
 
 Look for contrast. If Path A shows The Sun and Path B shows Five of Pentacles, your choice is pretty clear. But if both show moderate cards—like Eight of Pentacles and Three of Cups—the decision becomes about which experience better aligns with your third card.
 
+{% include spread-products.html %}
+
 ## What to Do After Your Reading
 
 Record your reading. Write down the cards, your interpretation, and—this is important—how you feel about what the cards revealed. Sometimes your reaction to the reading tells you more than the cards themselves.

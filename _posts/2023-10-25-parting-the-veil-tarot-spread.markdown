@@ -71,6 +71,8 @@ Then read 2, 3 and 4 as a group, out loud if you can. Speaking a message aloud t
 
 Read 5 and 6 last, and read them against Card 1. Advice from the person that Card 1 described is more specific, and often more pointed, than advice in the abstract.
 
+{% include spread-products.html %}
+
 ## Where the Veil Idea Comes From
 
 The idea that the barrier between worlds thins at Samhain first turns up in print in 1940, and it isn't in the medieval Irish sources, where the divide is permanent and the traffic across it goes both ways all year. [Five claims about Samhain](/halloween-origins-samhain-claims) traces that one back to where it started.

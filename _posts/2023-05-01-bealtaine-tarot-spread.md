@@ -22,3 +22,5 @@ Card 3: Embrace the energy of renewal and fresh beginnings as the third card unv
 Card 4: Identify the aspects of your life that are ready to be relinquished and allowed to fall away. The insights from the fourth card provide you with the necessary wisdom to release what no longer serves your path, creating space for new opportunities and transformative experiences.
 
 Engage with the power of the Beltaine Tarot Spread and embrace the transformative energy of growth, protection, renewal, and release as you embark on a journey of self-discovery and empowerment.
+
+{% include spread-products.html %}

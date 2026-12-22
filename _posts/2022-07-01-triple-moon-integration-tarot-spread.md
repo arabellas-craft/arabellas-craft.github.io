@@ -28,3 +28,5 @@ This personal growth tarot spread is more than just a reading; it's a ritualisti
 Whether you're a seasoned tarot enthusiast or a beginner seeking tarot guidance, the Triple Moon Tarot Spread is a powerful tool for self-reflection and personal evolution. Perform this spread during each lunar phase to gain a comprehensive understanding of your journey and align yourself with the natural rhythms of the universe.
 
 Embrace the transformative power of the moon and embark on a journey of self-discovery with the Triple Moon Tarot Spread. Start your reading today and unlock your full potential.
+
+{% include spread-products.html %}

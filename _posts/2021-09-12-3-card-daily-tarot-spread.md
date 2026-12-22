@@ -20,3 +20,5 @@ Actionable Guidance: Embrace your day with a clear plan of action. Discover what
 Letting Go: Release what no longer serves you. The Daily Tarot Card Spread helps you identify and let go of what needs to be released from your life, allowing space for new energies and opportunities to flow in.
 
 Engaging in this daily ritual provides you with the tools to create a more intentional and empowered daily life. The Daily Tarot Card Spread is your key to daily clarity, focus, and the ability to seize each day with purpose.
+
+{% include spread-products.html %}

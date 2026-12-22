@@ -36,6 +36,8 @@ The Beginner's Shadow Work Spread uses five cards to gently guide you through re
 4. Write down your immediate reactions before analyzing the cards
 5. Return to your reading after a day or two; shadow insights often deepen with time
 
+{% include spread-products.html %}
+
 ## The Five Positions Explained
 
 ### Position 1: The Hidden Aspect

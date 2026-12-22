@@ -293,6 +293,50 @@ footer {
   }
 }
 
+// Ko-fi product rows on tarot spread pages
+.spread-products {
+  background: rgba($blue, 0.25);
+  border-radius: 1rem;
+  padding: 1rem;
+  margin-bottom: 0.5rem;
+  p {
+    font-size: 1rem;
+    line-height: 1.5;
+    padding-bottom: 1rem;
+  }
+  a {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    text-decoration: none;
+    font-size: 1rem;
+    line-height: 1.5;
+    + a {
+      margin-top: 1rem;
+    }
+    &:hover {
+      color: $black;
+      .name {
+        text-decoration: none;
+      }
+    }
+  }
+  img {
+    flex: none;
+    width: 4.5rem;
+    height: auto;
+    margin: 0;
+  }
+  .name {
+    display: block;
+    text-decoration: underline;
+    text-decoration-color: $blue;
+    text-decoration-thickness: 0.15rem;
+    text-underline-offset: 0.25rem;
+    margin-bottom: 0.25rem;
+  }
+}
+
 @media (max-width: 1224px) {
   .hide-on-small {
     display: none;

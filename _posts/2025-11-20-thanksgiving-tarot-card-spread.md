@@ -58,3 +58,5 @@ Set aside 20-30 minutes when you're both relatively calm. Find a quiet moment; t
 You're looking for conversation, not prediction. The spread only works if you follow through on what the cards suggest and make real changes to how you're handling holiday stress.
 
 Pay attention to what comes up and do something about it. Connection and understanding matter more than perfect execution, just get through the holidays with your relationship intact and maybe even stronger.
+
+{% include spread-products.html %}

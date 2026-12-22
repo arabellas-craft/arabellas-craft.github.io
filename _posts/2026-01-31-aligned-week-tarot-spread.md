@@ -42,6 +42,8 @@ Then look at card 3. How do those two energies combine? Sometimes they amplify e
 
 Card 4 tells you where to place your attention. Not necessarily what to do, but where your agency lives. This might be an action, an attitude shift, a boundary, or simply awareness.
 
+{% include spread-products.html %}
+
 ## When to Use This Spread
 
 Sunday evenings work well. Monday mornings too. Whenever you want to orient yourself before the week begins.

@@ -58,6 +58,8 @@ Then look at whether Card 1 and Card 3 tell a coherent story. What you release a
 
 Card 2 sits between them. Read it last, after you've understood what's being released and what's being kept. What you're ready to welcome only makes sense in relation to those two.
 
+{% include spread-products.html %}
+
 ## Tips for Beginners
 
 You don't need to interpret every possible meaning of a card. Pick one thing it's saying to you and work with that.

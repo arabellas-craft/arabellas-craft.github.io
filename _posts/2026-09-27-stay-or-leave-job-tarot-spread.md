@@ -79,6 +79,8 @@ Then read Card 1 against each side. Does Card 3 answer the real problem? Does Ca
 
 Say Card 1 is the Ten of Wands, someone carrying far too much. Card 3 is the Queen of Pentacles, and Card 5 is the Knight of Wands. Staying with a change points to a practical fix, like a manager who would back a lighter load. Leaving points to fast movement and new energy. Both sides answer the Ten of Wands, so the choice comes down to which one you have the appetite for.
 
+{% include spread-products.html %}
+
 ## Tips for Beginners
 
 If Card 1 is a court card, name the person before you read the rest. The spread reads differently once you know the problem is a person.

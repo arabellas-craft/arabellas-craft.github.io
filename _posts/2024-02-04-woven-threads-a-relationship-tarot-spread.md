@@ -27,3 +27,5 @@ Imagine each card as a vibrant thread, carefully woven together to create the in
 
 ## Ready to Begin?
 This relationship tarot spread is perfect for anyone seeking insights into their future love life, whether embarking on a new connection or nurturing an existing one. Ready to weave your own tapestry of love and understanding? Remember, tarot is a tool for self-exploration, not a definitive prediction. Embrace the journey of weaving your own love story!
+
+{% include spread-products.html %}

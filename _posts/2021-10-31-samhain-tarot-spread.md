@@ -63,6 +63,8 @@ Then read the bottom row. Card 3 is what you keep and Card 4 is what comes back.
 
 Read Card 5 last. It sits in the middle because it holds the rest of the spread up. A hard top row with a strong center card is a winter you'll get through fine.
 
+{% include spread-products.html %}
+
 ## Samhain as the Start of Winter
 
 You'll often see Samhain called the Celtic New Year. That idea started as a Victorian suggestion and spread from there ([the history is here](/halloween-origins-samhain-claims)). The Irish sources treat Samhain as the start of winter, and that's how this spread reads it.

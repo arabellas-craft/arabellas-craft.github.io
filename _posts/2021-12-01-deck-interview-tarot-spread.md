@@ -41,3 +41,5 @@ Write down the three cards and what you made of them. Check your notes after a f
 This is the shortest spread in my [Deck Interview Tarot Spreads PDF](https://ko-fi.com/s/6294b549e5?utm_source=website&utm_medium=product%20link){:target="_blank" rel="noopener noreferrer"}. The other four use 4, 5, 7 and 9 cards, and each has its own example reading. It's pay what you want.
 
 For the reasons to do this at all, read [why new tarot readers should interview their decks](/interview-your-tarot-deck).
+
+{% include spread-products.html %}

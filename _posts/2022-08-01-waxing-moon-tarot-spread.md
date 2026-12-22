@@ -21,3 +21,5 @@ Card 3: Unlock the gateways to enrichment and fulfillment as the third card shed
 Card 4: Discover the sacred pathways to accessing your inner magic during this auspicious phase. The fourth card of the Waxing Moon Tarot Spread offers profound insights and guidance on how to tap into your innate power and wisdom, allowing you to align with the mystical forces of the universe.
 
 Engage with the transformative energies of the Waxing Moon Tarot Spread and unlock the potential for growth, manifestation, and magic in your life. Embrace this auspicious time to nurture your desires, manifest your intentions, and awaken the magic that resides within you.
+
+{% include spread-products.html %}

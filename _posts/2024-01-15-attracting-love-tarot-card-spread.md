@@ -20,3 +20,5 @@ This is a specially crafted tarot card spread designed to delve into the realm o
 5, 6, & 7 The Way Forward: Discover the keys to overcoming your obstacles and building connections. These cards offer guidance on resolving challenges and paving the way for a harmonious and fulfilling romantic journey.
 
 Unlock the mysteries of love with the Attracting Love Spread, allowing the tarot to guide you toward a deeper understanding of your love life and the steps needed to attract and nurture genuine connections.
+
+{% include spread-products.html %}

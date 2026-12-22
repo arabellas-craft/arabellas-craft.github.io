@@ -75,6 +75,8 @@ The imagery matters as much as traditional meanings. Notice where figures are lo
 
 Trust your gut reactions. If the Ten of Cups in the action position makes you feel anxious rather than hopeful, that reaction is valuable information.
 
+{% include spread-products.html %}
+
 ## When to Use This Spread
 
 This spread works well for relationships in transition, when you sense something shifting but can't quite identify what. It's good for recurring conflicts, when the same issues keep surfacing and you need fresh perspective. Use it for communication breakdowns, when talking directly hasn't created movement, or before difficult conversations to understand the landscape before attempting repair.

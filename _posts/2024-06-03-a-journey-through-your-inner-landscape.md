@@ -27,6 +27,8 @@ In the realm of personal growth, "shadow work" is a term coined by psychologist 
 
 **Reflect and Journal:** Take time to meditate on the messages revealed by the cards. Journal your insights, emotions, and any actions you feel called to take.
 
+{% include spread-products.html %}
+
 ## Benefits of Shadow Work
 * Increased self-awareness: Understand your motivations, behaviors, and patterns.
 * Emotional healing: Release suppressed emotions and past traumas.

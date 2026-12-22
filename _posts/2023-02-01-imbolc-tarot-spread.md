@@ -23,3 +23,5 @@ Card 4: Delve into the areas of your life that are ready to be cleared and purif
 Card 5: Embrace the transformative insights from the fifth card, which provides guidance on how to create room for new growth and opportunities. Discover the practical steps and strategies that can help you pave the way for fresh beginnings and flourishing experiences in your journey ahead.
 
 Experience the profound magic of the Imbolc/Imbolg Tarot Reading, and embrace the spirit of renewal and growth as you step into a season of new beginnings and transformative possibilities.
+
+{% include spread-products.html %}

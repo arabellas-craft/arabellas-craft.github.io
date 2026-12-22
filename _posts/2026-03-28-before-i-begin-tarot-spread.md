@@ -76,6 +76,8 @@ Then look at Card 2 and Card 4 together. What's the obstacle, and what's on the 
 
 Read all four as a sequence last. Where you're starting from, what to watch for, what you have, and where that leads. It usually holds together as a single coherent picture.
 
+{% include spread-products.html %}
+
 ## Tips for Beginners
 
 Cards 2 and 4 are dealt sideways. When you turn them over, read them upright or reversed based on which orientation feels right. There's no rule here. Trust your first instinct.

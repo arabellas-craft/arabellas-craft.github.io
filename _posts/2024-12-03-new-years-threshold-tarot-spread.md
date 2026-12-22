@@ -43,3 +43,5 @@ Best Times to Use This Spread:
 
 This thoughtfully designed spread offers a comprehensive framework for annual reflection and planning, making it an invaluable tool for anyone seeking deeper insight into their yearly journey. Whether you're new to tarot or an experienced reader, this spread provides a meaningful way to honor the passing of time and consciously step into new beginnings.
 Remember, while this spread can offer valuable insights, you are always the author of your own story. Use these cards as guideposts rather than absolute predictions, allowing them to illuminate possibilities rather than dictate outcomes.
+
+{% include spread-products.html %}

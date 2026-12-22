@@ -44,3 +44,5 @@ These cards often hurt a little. That's how you know they're right.
 New moon nights work well for beginnings and intentions. But honestly? Use it when you're genuinely ready to hear the answer, whenever that is.
 
 Pull these cards when you're willing to do the work the last three cards ask of you. Otherwise you're just fortune-telling, and fortune-telling without follow-through is entertainment, not growth.
+
+{% include spread-products.html %}

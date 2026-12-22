@@ -83,6 +83,8 @@ Say Card 1 is the Five of Pentacles, someone out in the cold. Card 2 is the Six 
 
 If Card 4 is a hard card, don't panic. Draw one more card, place it beside Card 4, and ask "What small sign of light is already here?"
 
+{% include spread-products.html %}
+
 ## Turning Card 5 into a Winter Solstice Intention
 
 Card 5 works well as a solstice intention. Write it as one short sentence that starts with "I will," so it's something you can do between now and Imbolc.

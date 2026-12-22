@@ -19,3 +19,5 @@ Card 2: Uncover the sacred techniques and practices that can help you cultivate 
 Card 3: Embrace the liberating guidance offered by the third card, which illuminates the aspects of your life that are ready to be released for your continued grounding and well-being. Discover the empowering wisdom that allows you to let go of what no longer serves your path, creating space for renewed energy and a more harmonious existence.
 
 Engage with the power of the Grounding Tarot to foster a life of stability, balance, and inner alignment. Unlock the transformative potential of this tarot spread and embark on a journey of self-discovery and empowerment, nurturing a deep connection with the grounding forces of the universe.
+
+{% include spread-products.html %}

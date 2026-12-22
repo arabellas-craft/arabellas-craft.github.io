@@ -66,6 +66,8 @@ Write it down. Date it. Six months from now, you'll be surprised by what you've 
 
 If you're looking for more ways to work with tarot reflectively, [this shadow work spread](https://juniperdivination.com/free-tarot-spreads/journey-through-your-inner-landscape-a-tarot-spread-for-shadow-work) offers tools for investigating patterns with more depth.
 
+{% include spread-products.html %}
+
 ## When to Use This Spread
 
 The obvious time is late December or early January. The turning of the year creates natural momentum for reflection, even if it's arbitrary.
