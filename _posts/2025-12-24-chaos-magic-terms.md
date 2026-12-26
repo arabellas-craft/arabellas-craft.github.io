@@ -202,7 +202,7 @@ The distinction: There's a difference between healthy desire (you want the thing
 
 The first is fine. The second kills the working.
 
-Get [step-by-step sigil creation and charging techniques](/how-to-make-sigils-austin-osman-spare-method).
+Get [step-by-step sigil creation and charging techniques](/how-to-make-sigils-austin-osman-spare-method). For a worked use, see [how to make a protection sigil](/protection-sigil).
 
 {% include article-kofi-callout.html %}
 
