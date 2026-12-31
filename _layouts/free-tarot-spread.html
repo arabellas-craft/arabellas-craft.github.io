@@ -7,7 +7,9 @@
   <body>
     {% include header.html %}
     <article>
-      <img src="/assets/img/free-tarot-spread/{{ page.img }}" alt="{{ page.title }}" title="{{ page.title }}" class="tarot-spread">
+      {%- assign web_path = "/assets/img/free-tarot-spread/web/" | append: page.img -%}
+      {%- assign web_img = site.static_files | where: "path", web_path | first %}
+      <img src="/assets/img/free-tarot-spread/{{ page.img }}"{% if web_img %} srcset="{{ web_path }} 1000w" sizes="(max-width: 30rem) 100vw, 30rem"{% endif %} alt="{{ page.title }}" title="{{ page.title }}" class="tarot-spread">
       <br>
       <h1 class="title">{{page.title}}</h1>
       <p class="margin-auto"><a href="/free-tarot-spreads">See More Tarot Spreads</a></p>
