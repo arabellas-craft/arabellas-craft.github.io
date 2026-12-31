@@ -29,7 +29,8 @@
       {% include article-kofi-callout.html %}
     </article>
     <aside class="meta">
-      <!-- Share, read time, date -->
+      <!-- Author, share, date -->
+      {% include byline.html %}
       <p class="label">Share</p>
       {% assign post_url = site.url | append: site.baseurl | append: page.url %}
       {% assign share_title = page.title | url_encode %}

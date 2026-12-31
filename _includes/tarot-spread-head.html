@@ -48,7 +48,12 @@
       },
       "url": "{{ site.url }}{{ site.baseurl }}{{ page.url }}",
 {% if page.last_modified_at %}      "dateModified": "{{ page.last_modified_at | date_to_xmlschema }}",
-{% endif %}      "isPartOf": {
+{% endif %}      "author": {
+        "@type": "Person",
+        "name": "Arabella",
+        "url": "{{ site.url }}/about/"
+      },
+      "isPartOf": {
         "@type": "WebSite",
         "name": "Juniper Divination",
         "url": "{{ site.url }}"
