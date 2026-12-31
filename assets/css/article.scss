@@ -237,27 +237,6 @@ aside {
     color: $black;
   }
 
-  .byline {
-    margin-bottom: 2rem;
-
-    .label {
-      margin-bottom: 0.5rem;
-    }
-
-    .author {
-      font-size: 0.9rem;
-      margin-bottom: 0.5rem;
-      padding-bottom: 0;
-    }
-
-    .author-bio {
-      font-size: 0.8rem;
-      line-height: 1.5;
-      color: $grey-text;
-      padding-bottom: 0;
-    }
-  }
-
   .label {
     font-size: 0.8rem;
     letter-spacing: 0.12em;
@@ -291,6 +270,46 @@ aside {
   }
 }
 
+// Author byline: end of the sidebar on articles, end of the page on spreads
+.byline {
+  margin-top: 2rem;
+
+  .label {
+    font-size: 0.8rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: $blue-text;
+    margin: 0 0 0.5rem;
+    padding-bottom: 0;
+    font-weight: 600;
+  }
+
+  .author {
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+    padding-bottom: 0;
+  }
+
+  .author-bio {
+    font-size: 0.8rem;
+    line-height: 1.5;
+    color: $grey-text;
+    padding-bottom: 0;
+  }
+}
+
+article .byline {
+  margin-top: 3rem;
+
+  .author {
+    font-size: 1.1rem;
+  }
+
+  .author-bio {
+    font-size: 1rem;
+  }
+}
+
 @media (max-width: 1224px) {
   body {
     grid-template-columns: minmax(0, 1fr);
@@ -315,13 +334,8 @@ aside {
       max-width: 36rem;
       justify-self: center;
     }
-    // Spreads keep the image first on small screens, so the byline goes below.
-    &.spread-meta {
-      order: 2;
-      margin: 2rem 0 0;
-    }
-    // On articles this block sits above the title, so show only the name.
-    &:not(.spread-meta) .author-bio {
+    // This block sits above the title on small screens, so show only the name.
+    .author-bio {
       display: none;
     }
     ol {
