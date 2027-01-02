@@ -22,7 +22,7 @@ The new moon is generally seen as a time to:
 * Look inward to see what needs to be attended to
 * Tune into stillness
 * Encourage new growth
-* Some people find that their intuition is heightened during the new moon which makes it a great time to do [your own tarot reading](/free-tarot-spreads/full-moon-tarot-spread)
+* Some people find that their intuition is heightened during the new moon which makes it a great time to do [your own tarot reading](/free-tarot-spreads/new-moon-month-ahead-tarot-spread)
 
 ![](/assets/img/divider.svg){:.divider}
 
