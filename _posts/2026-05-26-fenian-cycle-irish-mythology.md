@@ -29,7 +29,7 @@ The Fenian Cycle has more late and folkloric material than any of the other cycl
 
 The cycle has a long and complicated reception history outside Ireland. The Scottish poet James Macpherson's *Poems of Ossian* (1760s), which presented partly-translated, partly-invented Fenian material as the work of a 3rd-century bard named Ossian, became a Europe-wide literary phenomenon and influenced Goethe, Napoleon, and the Romantic movement broadly[^1]. Later 19th- and 20th-century retellings by Lady Gregory (*Gods and Fighting Men*, 1904) and Standish O'Grady consolidated the cycle's modern shape.
 
-The Christian framing in this cycle is more visible than in the Ulster Cycle, mostly because *Acallam na Senórach* is built around Patrick as the listener and recorder. The Fianna stories survive precisely because they're being told to a Christian saint who orders his scribes to write them down.
+The Christian framing in this cycle is more visible than in the Ulster Cycle, mostly because *Acallam na Senórach* is built around Patrick as the listener and recorder. The Fianna stories survive precisely because they're being told to a Christian saint who orders his scribes to write them down. The Patrick of the *Acallam* is a storyteller's character. For the historical one, see [what the record says about Patrick, the druids and the snakes](/all-snakes-day-myth-st-patrick-druids).
 
 Practical takeaway: when you meet a Fenian story, find out when it was composed. A Fenian ballad from a 12th-century manuscript carries different weight than a folktale recorded in 1890.
 
