@@ -80,7 +80,6 @@ categories: Divination, Tarot readings, Psychic readings, Tarot card meanings, S
 <br><br><br><br>
 ## Tarot Decks
 <div class="gallery">
-  <a href="https://juniperdivination.etsy.com/listing/1288443302" target="_blank" rel="noopener noreferrer"><img src="/assets/img/tarot-decks/magpie-tarot-deck.jpg" alt="Magpie Tarot Deck"></a>
   <a href="https://juniperdivination.etsy.com/listing/1320932639" target="_blank" rel="noopener noreferrer"><img src="/assets/img/tarot-decks/magpie-tarot-booster-pack.jpg" alt="Magpie Booster"></a>
   <a href="https://ko-fi.com/s/5f1138f832" target="_blank" rel="noopener noreferrer"><img src="/assets/img/tarot-decks/rider-waite-smith-digital-tarot-deck.jpg" alt="Rider-Waite-Smith Printable Tarot Deck"></a>
   <a href="https://ko-fi.com/s/522351405d" target="_blank" rel="noopener noreferrer"><img src="/assets/img/tarot-decks/ancien-tarot-de-marseille-digital-tarot-deck.jpg" alt="Vintage Tarot de Marseille Deck: Classic Printable Cards (PDF Download)"></a>

@@ -78,3 +78,83 @@
     width: 100%;
   }
 }
+
+
+// Links page (the link in social profiles)
+main.minimal {
+  grid-column: 1 / -1;
+  width: 100%;
+  max-width: 26rem;
+  margin: 0 auto;
+  padding: 1.5rem 0 2.5rem;
+  text-align: center;
+
+  > img {
+    display: block;
+    width: 7rem;
+    margin: 0 auto 0.5rem;
+  }
+
+  h1 {
+    margin-bottom: 1.25rem;
+  }
+
+  h2 {
+    font-size: 1.5rem;
+    margin: 1.75rem 0 0.75rem;
+  }
+
+  .button {
+    background: #486066; // darker than $blue so the text is easier to read
+    margin-bottom: 0.75rem;
+    &:hover, &:focus-visible {
+      background: $black;
+      color: $white;
+    }
+  }
+
+  .more {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.25rem 1.5rem;
+    margin-top: 1.25rem;
+    a {
+      padding: 0.75rem 0;
+    }
+    a:first-child {
+      flex-basis: 100%;
+    }
+  }
+
+  .products {
+    text-align: left;
+
+    h3 {
+      text-align: center;
+      margin: 2rem 0 0.5rem;
+    }
+
+    ul {
+      list-style: none;
+    }
+
+    li {
+      padding: 0.875rem 0;
+      border-top: 1px solid rgba($blue, 0.5);
+      line-height: 1.5;
+    }
+
+    li a {
+      font-size: 1.125rem;
+      font-weight: 600;
+    }
+
+    .price {
+      display: block;
+      margin-top: 0.25rem;
+      font-size: 0.9375rem;
+      font-weight: 600;
+    }
+  }
+}
